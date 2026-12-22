@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Yalla 30</string>
+    <string name="title_activity_main">Yalla 30</string>
+    <string name="package_name">ma.yalla30.app</string>
+    <string name="custom_url_scheme">ma.yalla30.app</string>
+</resources>
